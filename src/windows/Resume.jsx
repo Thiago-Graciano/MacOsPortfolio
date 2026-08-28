@@ -19,7 +19,7 @@ const Resume = () => {
                 <h2>Cúrriculo.pdf</h2>
 
                 <a
-                    href="/files/CurriculoThiagoGraciano.pdf"
+                    href="/files/CV-Thiago-Graciano-sem-Projetos.pdf"
                     download
                     className="cursor-pointer"
                     title="Baixe o meu currículo"
@@ -27,7 +27,7 @@ const Resume = () => {
                     <Download className="icon" />
                 </a>
             </div>
-            <Document file="files/CurriculoThiagoGraciano.pdf">
+            <Document file="files/CV-Thiago-Graciano-sem-Projetos.pdf">
                 <Page
                     pageNumber={1}
                     renderTextLayer

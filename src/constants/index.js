@@ -188,19 +188,23 @@ const photosLinks = [
 const gallery = [
   {
     id: 1,
-    img: "/images/gal1.png",
+    name: "Hackathon - Hackabee 6.0",
+    img: "/images/1.png",
   },
   {
     id: 2,
-    img: "/images/gal2.png",
+    name: "Dia da vitória - Hackabee 4.0",
+    img: "/images/2.png",
   },
   {
     id: 3,
-    img: "/images/gal3.png",
+    name: "Unect Jr. no Londrina Jr.",
+    img: "/images/3.png",
   },
   {
     id: 4,
-    img: "/images/gal4.png",
+    name: "Pitch Day - Hackabee 6.0",
+    img: "/images/4.png",
   },
 ];
 

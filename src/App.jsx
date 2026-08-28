@@ -15,7 +15,8 @@ import {
   Finder,
   Text,
   Image,
-  Contact
+  Contact,
+  Photos
 } from "#windows"
 
 gsap.registerPlugin(Draggable)
@@ -34,6 +35,8 @@ const App = () => {
       <Text />
       <Image />
       <Contact />
+      <Photos />
+
       <Home />
     </main>
   )
